@@ -1,0 +1,33 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8f9fa;
+}
+
+.product-card {
+  width: 22rem;
+  text-align: center;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+}
+
+.product-card img {
+  width: 200px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+.greeting-img {
+  width: 100px;
+  margin-top: 10px;
+  border-radius: 50%;
+}
+
+h2, h4, p {
+  margin: 6px 0;
+}
